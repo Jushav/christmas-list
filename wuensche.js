@@ -1,8 +1,8 @@
 // ✏️ HIER BEARBEITEN – dann committen & pushen.
 // status: "frei" | "reserviert" | "geschenkt"
 
-const TITEL = "Weihnachtswünsche von Anna";   // <- Namen anpassen
-const UNTERTITEL = "Such dir etwas aus. Ich markiere es, damit nichts doppelt gekauft wird.";
+const TITEL = "Weihnachtswünsche von Jannika";   // <- Namen anpassen
+const UNTERTITEL = "";
 
 const WUENSCHE = [
   {
