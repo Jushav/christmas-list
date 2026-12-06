@@ -118,8 +118,8 @@
   <ul id="liste"></ul>
 </main>
 
-<script src="wuensche.js"></script>
 <script>
+function start() {
   const LABEL = { frei: "Noch frei", reserviert: "Reserviert", geschenkt: "Schon geschenkt" };
   document.getElementById("titel").textContent = TITEL;
   document.getElementById("untertitel").textContent = UNTERTITEL;
@@ -195,6 +195,18 @@
     });
   });
   zeige("alle");
+}
+
+// Wünsche immer frisch laden: der Zeitstempel umgeht den Browser- und CDN-Cache
+const skript = document.createElement("script");
+skript.src = "wuensche.js?t=" + Date.now();
+skript.onload = start;
+skript.onerror = () => {
+  document.getElementById("titel").textContent = "Wunschliste";
+  document.getElementById("untertitel").textContent = "Die Wünsche konnten gerade nicht geladen werden. Bitte Seite neu laden.";
+};
+document.body.append(skript);
 </script>
 </body>
 </html>
+
