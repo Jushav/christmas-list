@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weihnachtswunschliste</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --snow: #eef2f4;
+    --paper: #ffffff;
+    --spruce: #1f3b2f;
+    --berry: #a3223b;
+    --gold: #b88a1e;
+    --stone: #8a949b;
+    --text: #1d2a25;
+    --muted: #5b6862;
+    --line: #d5dde1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --snow: #14201b;
+      --paper: #1d2c25;
+      --spruce: #e4efe8;
+      --berry: #e0607a;
+      --gold: #e0b44a;
+      --stone: #7d8a83;
+      --text: #e8efeb;
+      --muted: #a2b0a8;
+      --line: #2e4138;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-padding-top: 1rem; }
+  body {
+    margin: 0;
+    background: var(--snow);
+    color: var(--text);
+    font-family: "Nunito Sans", system-ui, sans-serif;
+    font-size: 1.05rem;
+    line-height: 1.55;
+  }
+  main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  h1 {
+    font-family: "Young Serif", Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(2.1rem, 8vw, 3.2rem);
+    line-height: 1.1;
+    color: var(--spruce);
+    margin: 0 0 .75rem;
+  }
+  .intro { color: var(--muted); margin: 0 0 1.75rem; max-width: 34rem; }
+  .stand {
+    display: flex; flex-wrap: wrap; gap: .5rem 1.25rem;
+    padding: .9rem 0; margin-bottom: 1.25rem;
+    border-top: 2px solid var(--spruce); border-bottom: 1px solid var(--line);
+    font-weight: 600;
+  }
+  .stand b { font-family: "Young Serif", Georgia, serif; font-weight: 400; font-size: 1.4rem; margin-right: .3rem; }
+  .stand .f b { color: var(--berry); } .stand .r b { color: var(--gold); } .stand .g b { color: var(--stone); }
+  .filter { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.5rem; }
+  .filter button {
+    font: inherit; font-size: .95rem; font-weight: 600;
+    padding: .45rem .95rem; border-radius: 999px;
+    border: 1.5px solid var(--spruce); background: transparent; color: var(--spruce);
+    cursor: pointer;
+  }
+  .filter button[aria-pressed="true"] { background: var(--spruce); color: var(--snow); }
+  button:focus-visible, a:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+  li.wunsch {
+    position: relative;
+    background: var(--paper);
+    border-radius: 6px;
+    padding: 1.1rem 1.25rem 1.1rem 2rem;
+    box-shadow: 0 1px 0 var(--line);
+    overflow: hidden;
+  }
+  /* Geschenkband: Farbe zeigt den Status */
+  li.wunsch::before {
+    content: ""; position: absolute; left: .7rem; top: 0; bottom: 0; width: .55rem;
+    background: var(--berry);
+  }
+  li.reserviert::before { background: var(--gold); }
+  li.geschenkt::before { background: var(--stone); }
+  li.geschenkt h2 { text-decoration: line-through; text-decoration-thickness: 1.5px; color: var(--muted); }
+  li.geschenkt { opacity: .75; }
+
+  .kopf { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+  h2 { font-size: 1.15rem; font-weight: 700; margin: 0; }
+  .badge { font-size: .85rem; font-weight: 700; color: var(--berry); }
+  .reserviert .badge { color: var(--gold); }
+  .geschenkt .badge { color: var(--muted); }
+  .beschr { margin: .25rem 0 0; color: var(--muted); }
+  .fuss { margin-top: .6rem; display: flex; gap: 1.25rem; flex-wrap: wrap; font-size: .95rem; }
+  .fuss a { color: var(--spruce); font-weight: 600; }
+  .leer { color: var(--muted); padding: 1.5rem 0; }
+  footer { margin-top: 2.5rem; color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="titel"></h1>
+  <p class="intro" id="untertitel"></p>
+
+  <div class="stand" id="stand" aria-live="polite"></div>
+
+  <div class="filter" role="group" aria-label="Filter">
+    <button data-f="alle" aria-pressed="true">Alle</button>
+    <button data-f="frei" aria-pressed="false">Noch frei</button>
+    <button data-f="reserviert" aria-pressed="false">Reserviert</button>
+    <button data-f="geschenkt" aria-pressed="false">Geschenkt</button>
+  </div>
+
+  <ul id="liste"></ul>
+
+  <footer>Möchtest du etwas schenken? Sag mir kurz Bescheid, dann markiere ich den Wunsch als reserviert.</footer>
+</main>
+
+<script src="wuensche.js"></script>
+<script>
+  const LABEL = { frei: "Noch frei", reserviert: "Reserviert", geschenkt: "Schon geschenkt" };
+  document.getElementById("titel").textContent = TITEL;
+  document.getElementById("untertitel").textContent = UNTERTITEL;
+  document.title = TITEL;
+
+  const zaehle = s => WUENSCHE.filter(w => w.status === s).length;
+  const stand = document.getElementById("stand");
+  [["f", "frei", "noch frei"], ["r", "reserviert", "reserviert"], ["g", "geschenkt", "geschenkt"]].forEach(([c, s, t]) => {
+    const d = document.createElement("div");
+    d.className = c;
+    const b = document.createElement("b");
+    b.textContent = zaehle(s);
+    d.append(b, t);
+    stand.append(d);
+  });
+
+  const liste = document.getElementById("liste");
+  function zeige(filter) {
+    liste.replaceChildren();
+    const treffer = WUENSCHE.filter(w => filter === "alle" || w.status === filter);
+    if (!treffer.length) {
+      const p = document.createElement("li");
+      p.className = "leer";
+      p.textContent = "Hier ist gerade nichts.";
+      liste.append(p);
+      return;
+    }
+    treffer.forEach(w => {
+      const li = document.createElement("li");
+      li.className = "wunsch " + w.status;
+
+      const kopf = document.createElement("div");
+      kopf.className = "kopf";
+      const h = document.createElement("h2");
+      h.textContent = w.name;
+      const badge = document.createElement("span");
+      badge.className = "badge";
+      badge.textContent = LABEL[w.status] || w.status;
+      kopf.append(h, badge);
+      li.append(kopf);
+
+      if (w.beschreibung) {
+        const p = document.createElement("p");
+        p.className = "beschr";
+        p.textContent = w.beschreibung;
+        li.append(p);
+      }
+
+      const fuss = document.createElement("div");
+      fuss.className = "fuss";
+      if (w.preis) {
+        const s = document.createElement("span");
+        s.textContent = w.preis;
+        fuss.append(s);
+      }
+      if (w.link) {
+        const a = document.createElement("a");
+        a.href = w.link;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.textContent = "Zum Angebot";
+        fuss.append(a);
+      }
+      if (fuss.children.length) li.append(fuss);
+      liste.append(li);
+    });
+  }
+
+  document.querySelectorAll(".filter button").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".filter button").forEach(b => b.setAttribute("aria-pressed", b === btn));
+      zeige(btn.dataset.f);
+    });
+  });
+  zeige("alle");
+</script>
+</body>
+</html>
