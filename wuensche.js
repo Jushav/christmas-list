@@ -24,7 +24,7 @@ const WUENSCHE = [
     beschreibung: "Taupe Purple oder Light Green, 650 oder 1000 ml",
     preis: "ca. 20 €",
     link: "https://amzn.eu/d/0iMnbct0",
-    status: "frei"
+    status: "geschenkt"
   },
   {
     name: "Adilette Aqua Badeschlappen",
@@ -59,7 +59,7 @@ const WUENSCHE = [
     beschreibung: "Silber oder Gold",
     preis: "ca. 40 €",
     link: "https://www.luamaya.com/products/glowing-lotus-choker",
-    status: "frei"
+    status: "geschenkt"
   },
   {
     name: "Sea of Stars Necklace",
