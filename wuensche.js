@@ -6,6 +6,48 @@ const UNTERTITEL = "";
 
 const WUENSCHE = [
   {
+    name: "Anker Nano Ladegerät",
+    beschreibung: "45W, Smart Display",
+    preis: "ca. 30 €",
+    link: "https://www.anker.com/de/products/a121d-anker-nano-ladegerat-45w-smart-display",
+    status: "frei"
+  },
+  {
+    name: "Lockenstab",
+    beschreibung: "Details bitte mit Justus klären :)",
+    preis: "ca. 25-180 €",
+    link: "",
+    status: "frei"
+  },
+  {
+    name: "KIVY Tritan Trinkflasche",
+    beschreibung: "Taupe Purple oder Light Green, 650 oder 1000 ml",
+    preis: "ca. 20 €",
+    link: "https://amzn.eu/d/0iMnbct0",
+    status: "frei"
+  },
+  {
+    name: "Adilette Aqua Badeschlappen",
+    beschreibung: "Off White, Größe 38",
+    preis: "ca. 20 €",
+    link: "https://www.adidas.de/adilette-aqua-badeschlappen/JP5183.html",
+    status: "frei"
+  },
+  {
+    name: "Schreibtischstuhl",
+    beschreibung: "Details bitte mit Justus klären :)",
+    preis: "ca. 150-200 €",
+    link: "",
+    status: "frei"
+  },
+  {
+    name: "Handyhülle S24",
+    beschreibung: "Details bitte mit Justus klären :)",
+    preis: "ca. 25 €",
+    link: "",
+    status: "frei"
+  },
+  {
     name: "Born to Shine Ring Bundle",
     beschreibung: "Silber oder Gold, Größe 52",
     preis: "ca. 60 €",
@@ -66,48 +108,6 @@ const WUENSCHE = [
     beschreibung: "Silber oder Gold",
     preis: "ca. 30 €",
     link: "https://www.luamaya.com/products/rays-of-light-bracelet",
-    status: "frei"
-  },
-  {
-    name: "Anker Nano Ladegerät",
-    beschreibung: "45W, Smart Display",
-    preis: "ca. 30 €",
-    link: "https://www.anker.com/de/products/a121d-anker-nano-ladegerat-45w-smart-display",
-    status: "frei"
-  },
-  {
-    name: "Lockenstab",
-    beschreibung: "Details bitte mit Justus klären :)",
-    preis: "ca. 25-180 €",
-    link: "",
-    status: "frei"
-  },
-  {
-    name: "KIVY Tritan Trinkflasche",
-    beschreibung: "Taupe Purple oder Light Green, 650 oder 1000 ml",
-    preis: "ca. 20 €",
-    link: "https://amzn.eu/d/0iMnbct0",
-    status: "frei"
-  },
-  {
-    name: "Adilette Aqua Badeschlappen",
-    beschreibung: "Off White, Größe 38",
-    preis: "ca. 20 €",
-    link: "https://www.adidas.de/adilette-aqua-badeschlappen/JP5183.html",
-    status: "frei"
-  },
-  {
-    name: "Schreibtischstuhl",
-    beschreibung: "Details bitte mit Justus klären :)",
-    preis: "ca. 150-200 €",
-    link: "",
-    status: "frei"
-  },
-  {
-    name: "Handyhülle S24",
-    beschreibung: "Details bitte mit Justus klären :)",
-    preis: "ca. 25 €",
-    link: "",
     status: "frei"
   }
 ];
