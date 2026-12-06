@@ -109,5 +109,12 @@ const WUENSCHE = [
     preis: "ca. 30 €",
     link: "https://www.luamaya.com/products/rays-of-light-bracelet",
     status: "frei"
+  },
+  {
+    name: "PHILIPS Dampfglätter",
+    beschreibung: "Weiß",
+    preis: "ca. 35 €",
+    link: "https://amzn.eu/d/05wiEm0Q",
+    status: "frei"
   }
 ];
