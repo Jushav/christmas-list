@@ -7,7 +7,7 @@ const UNTERTITEL = "";
 const WUENSCHE = [
   {
     name: "Anker Nano Ladegerät",
-    beschreibung: "45W, Smart Display",
+    beschreibung: "Polarweiß",
     preis: "ca. 30 €",
     link: "https://www.anker.com/de/products/a121d-anker-nano-ladegerat-45w-smart-display",
     status: "frei"
