@@ -7,7 +7,7 @@ const UNTERTITEL = "";
 const WUENSCHE = [
   {
     name: "Born to Shine Ring Bundle",
-    beschreibung: "Silber oder Gold",
+    beschreibung: "Silber oder Gold, Größe 52",
     preis: "ca. 60 €",
     link: "https://www.luamaya.com/products/born-to-shine-ring-bundle",
     status: "geschenkt"
@@ -77,8 +77,8 @@ const WUENSCHE = [
   },
   {
     name: "Lockenstab",
-    beschreibung: "",
-    preis: "ca. XX €",
+    beschreibung: "Details bitte mit Justus klären :)",
+    preis: "ca. 25-180 €",
     link: "",
     status: "frei"
   },
