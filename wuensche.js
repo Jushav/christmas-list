@@ -6,10 +6,59 @@ const UNTERTITEL = "";
 
 const WUENSCHE = [
   {
-    name: "Kaffeemühle (Handmühle, Keramikmahlwerk)",
-    beschreibung: "Gerne in Schwarz oder Edelstahl.",
+    name: "Born to Shine Ring Bundle",
+    beschreibung: "Silber oder Gold",
+    preis: "ca. 60 €",
+    link: "https://www.luamaya.com/products/born-to-shine-ring-bundle",
+    status: "geschenkt"
+  },
+  {
+    name: "Glowing Lotus Choker Gold",
+    beschreibung: "Silber oder Gold",
     preis: "ca. 40 €",
-    link: "https://www.example.com/kaffeemuehle",
+    link: "https://www.luamaya.com/products/glowing-lotus-choker",
+    status: "frei"
+  },
+  {
+    name: "Sea of Stars Necklace",
+    beschreibung: "Silber oder Gold",
+    preis: "ca. 45 €",
+    link: "https://www.luamaya.com/products/sea-of-stars-necklace",
+    status: "frei"
+  },
+  {
+    name: "Soft 'n' Subtle Hoop Bundle",
+    beschreibung: "Gold",
+    preis: "ca. 50 €",
+    link: "https://www.luamaya.com/products/soft-n-subtle-hoop-bundle-gold",
+    status: "geschenkt"
+  },
+  {
+    name: "Tinsel Chain Necklace",
+    beschreibung: "Silber oder Gold",
+    preis: "ca. 40 €",
+    link: "https://www.luamaya.com/products/tinsel-chain-necklace-silber",
+    status: "geschenkt"
+  },
+  {
+    name: "Annis Spiritual Pearl Ring",
+    beschreibung: "Größe 50",
+    preis: "ca. 40 €",
+    link: "https://www.luamaya.com/products/annis-spiritual-pearl-ring",
+    status: "frei"
+  },
+  {
+    name: "Curly Twist Ring",
+    beschreibung: "Silber oder Gold, Größe 50",
+    preis: "ca. 30 €",
+    link: "https://www.luamaya.com/products/curly-twist-ring-silber",
+    status: "geschenkt"
+  },
+  {
+    name: "Rays of Light Bracelet",
+    beschreibung: "Silber oder Gold",
+    preis: "ca. 30 €",
+    link: "https://www.luamaya.com/products/rays-of-light-bracelet",
     status: "frei"
   },
   {
