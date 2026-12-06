@@ -28,10 +28,17 @@ const WUENSCHE = [
   },
   {
     name: "Soft 'n' Subtle Hoop Bundle",
+    beschreibung: "Silber",
+    preis: "ca. 50 €",
+    link: "https://www.luamaya.com/products/soft-n-subtle-hoop-bundle-silber",
+    status: "geschenkt"
+  },
+  {
+    name: "Soft 'n' Subtle Hoop Bundle",
     beschreibung: "Gold",
     preis: "ca. 50 €",
     link: "https://www.luamaya.com/products/soft-n-subtle-hoop-bundle-gold",
-    status: "geschenkt"
+    status: "frei"
   },
   {
     name: "Tinsel Chain Necklace",
