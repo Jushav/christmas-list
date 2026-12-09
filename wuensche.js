@@ -10,7 +10,7 @@ const WUENSCHE = [
     beschreibung: "Polarweiß",
     preis: "ca. 30 €",
     link: "https://www.anker.com/de/products/a121d-anker-nano-ladegerat-45w-smart-display",
-    status: "frei"
+    status: "geschenkt"
   },
   {
     name: "Lockenstab",
@@ -45,7 +45,7 @@ const WUENSCHE = [
     beschreibung: "Details bitte mit Justus klären :)",
     preis: "ca. 25 €",
     link: "",
-    status: "frei"
+    status: "geschenkt"
   },
   {
     name: "Born to Shine Ring Bundle",
@@ -80,7 +80,7 @@ const WUENSCHE = [
     beschreibung: "Gold",
     preis: "ca. 50 €",
     link: "https://www.luamaya.com/products/soft-n-subtle-hoop-bundle-gold",
-    status: "frei"
+    status: "geschenkt"
   },
   {
     name: "Tinsel Chain Necklace",
@@ -108,7 +108,7 @@ const WUENSCHE = [
     beschreibung: "Silber oder Gold",
     preis: "ca. 30 €",
     link: "https://www.luamaya.com/products/rays-of-light-bracelet",
-    status: "frei"
+    status: "geschenkt"
   },
   {
     name: "PHILIPS Dampfglätter",
