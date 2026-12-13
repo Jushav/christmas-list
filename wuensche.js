@@ -17,7 +17,7 @@ const WUENSCHE = [
     beschreibung: "Details bitte mit Justus klären :)",
     preis: "ca. 25-180 €",
     link: "",
-    status: "frei"
+    status: "geschenkt"
   },
   {
     name: "KIVY Tritan Trinkflasche",
