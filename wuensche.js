@@ -38,7 +38,7 @@ const WUENSCHE = [
     beschreibung: "Details bitte mit Justus klären :)",
     preis: "ca. 150-200 €",
     link: "",
-    status: "frei"
+    status: "geschenkt"
   },
   {
     name: "Handyhülle S24",
