@@ -31,7 +31,7 @@ const WUENSCHE = [
     beschreibung: "Off White, Größe 38",
     preis: "ca. 20 €",
     link: "https://www.adidas.de/adilette-aqua-badeschlappen/JP5183.html",
-    status: "frei"
+    status: "reserviert"
   },
   {
     name: "Schreibtischstuhl",
